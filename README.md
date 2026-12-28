@@ -2,6 +2,8 @@
 
 一个零依赖、离线运行的 Windows 11 桌面小软件：把两张图片放在一起，用滑动（左右 / 上下）或点击切换的方式快速对比差异。单文件 `exe` 直接双击即可运行，无需安装。
 
+> **下载最新版**：[Releases · 图比 v1.7](https://github.com/yjy19910327/tubi/releases/latest)（`Tubi-v1.7.exe` + 使用说明）
+
 ## 功能特点
 
 - **三种对比模式**：左右滑动（默认）、上下滑动、点击切换（类 Photoshop Camera Raw 的 P 键对比）
