@@ -2,7 +2,7 @@
 
 一个零依赖、离线运行的 Windows 11 桌面小软件：把两张图片放在一起，用滑动（左右 / 上下）或点击切换的方式快速对比差异。单文件 `exe` 直接双击即可运行，无需安装。
 
-> **下载最新版**：[Releases · 图比 v1.7](https://github.com/yjy19910327/tubi/releases/latest)（`Tubi-v1.7.exe` + 使用说明）
+> **下载最新版**：[GitHub Releases](https://github.com/yjy19910327/tubi/releases/latest)（`Tubi-v1.7.exe` + `Tubi-v1.7-Manual.txt`）。仓库只存放源码与构建文件，可执行文件统一通过 Releases 发布。
 
 ## 功能特点
 
@@ -27,7 +27,7 @@
 
 ## 使用
 
-1. 双击 `图比 v1.7\图比.exe` 运行（最低支持 Windows 10/11 x64，已自带 WebView2 相关组件，无需安装）。
+1. 从 Releases 下载最新版 `Tubi-vX.Y.exe` 双击运行（最低支持 Windows 10/11 x64，已自带 WebView2 相关组件，无需安装）。
 2. 导入左图和右图（点击、拖入或粘贴）。
 3. 拖动分隔线或点击画面进行对比；右侧「历史图片」栏可随时把旧图重新放入左/右。
 4. 详细说明见最新版本目录下的 `使用说明.txt`。
@@ -42,7 +42,8 @@
 | `图片滑动对比/build/deps/` | WebView2 托管程序集与加载器（编译用） |
 | `图片滑动对比/build/make_icon.py` | 应用图标生成脚本 |
 | `图片滑动对比/使用说明.txt`、`启动.bat` | 说明文档与浏览器直开方式 |
-| `图比 v1.7/` | **最新版本**可执行文件与使用说明（仓库只保留最新版；历史版本见 Releases 与 git 历史） |
+
+> 可执行文件（`Tubi-vX.Y.exe`）与对应使用说明不随源码入库，统一发布在 [Releases](https://github.com/yjy19910327/tubi/releases) 中。
 
 ## 版本记录
 
