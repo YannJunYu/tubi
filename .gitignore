@@ -1,0 +1,10 @@
+# 本地私有工作数据（含 Quicker 数据库备份、工作日志等，绝不入库）
+.workbuddy/
+
+# 编译中间产物（交付版可执行文件见根目录「图比 vX.Y」）
+图片滑动对比/build/out/
+
+# 系统杂项
+Thumbs.db
+Desktop.ini
+.DS_Store
