@@ -20,13 +20,13 @@ using Microsoft.Web.WebView2.WinForms;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("图比")]
-[assembly: AssemblyDescription("图比 v1.8 · 图片查看与滑动对比")]
+[assembly: AssemblyDescription("图比 v1.8.1 · 图片查看与滑动对比")]
 [assembly: AssemblyProduct("图比")]
 [assembly: AssemblyCompany("图比")]
 [assembly: AssemblyCopyright("Copyright © 2026 图比")]
-[assembly: AssemblyVersion("1.8.0.0")]
-[assembly: AssemblyFileVersion("1.8.0.0")]
-[assembly: AssemblyInformationalVersion("v1.8")]
+[assembly: AssemblyVersion("1.8.1.0")]
+[assembly: AssemblyFileVersion("1.8.1.0")]
+[assembly: AssemblyInformationalVersion("v1.8.1")]
 
 namespace TubiCompare
 {
@@ -66,8 +66,8 @@ namespace TubiCompare
     internal static class Program
     {
         public const string AppName = "图比";
-        public const string AppVersion = "1.8";
-        public const string WindowTitle = "图比 v1.8";
+        public const string AppVersion = "1.8.1";
+        public const string WindowTitle = "图比 v1.8.1";
         internal const string SingleInstanceName = "TubiCompare.Desktop.SingleInstance";
         internal const string PipeName = "TubiCompare.OpenFile";
         internal static string InitialFilePath = null;
@@ -2473,7 +2473,7 @@ namespace TubiCompare
                     if (k != null)
                     {
                         k.SetValue("ApplicationName", AppDisplay);
-                        k.SetValue("ApplicationDescription", "图比 — 看图与图片滑动对比");
+                        k.SetValue("ApplicationDescription", "图比 — 看图与图片对比");
                         k.SetValue("ApplicationIcon", quoted + ",0");
                     }
                 }

@@ -53,12 +53,12 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `图片滑动对比/图片滑动对比.html` | 页面主源码（原生 HTML/CSS/JS，单文件） |
-| `图片滑动对比/build/src/Program.cs` | WinForms + WebView2 宿主源码 |
-| `图片滑动对比/build/res/` | 图标与内嵌 HTML 资源 |
-| `图片滑动对比/build/deps/` | WebView2 托管程序集与加载器（编译用） |
-| `图片滑动对比/build/make_icon.py` | 应用图标生成脚本 |
-| `图片滑动对比/使用说明.txt`、`启动.bat` | 说明文档与浏览器直开方式 |
+| `tubi/tubi.html` | 页面主源码（原生 HTML/CSS/JS，单文件） |
+| `tubi/build/src/Program.cs` | WinForms + WebView2 宿主源码 |
+| `tubi/build/res/` | 图标与内嵌 HTML 资源 |
+| `tubi/build/deps/` | WebView2 托管程序集与加载器（编译用） |
+| `tubi/build/make_icon.py` | 应用图标生成脚本 |
+| `tubi/使用说明.txt`、`启动.bat` | 说明文档与浏览器直开方式 |
 
 > 可执行文件（`Tubi-vX.Y.exe`）与对应使用说明不随源码入库，统一发布在 [Releases](https://github.com/YannJunYu/tubi/releases) 中。
 
@@ -73,11 +73,12 @@
 - **v1.6**：折叠条图标文字紧靠居中、黑白两套皮肤、移除交换/自动对比/导出、新增快捷键设置页
 - **v1.7**：文案统一「历史图片」、单条删除 + 清空记录、操作按钮移至预览图下方、预览大小设置、白色皮肤完成按钮修复、对比模式说明分段、「导入左图 / 导入右图」
 - **v1.8**：新增看图模式（默认，滚轮无极缩放 10%–1200% / ← → 切换同文件夹图片）、文件关联（9 种格式，可一键设为默认或单独开关）、「关于」独立弹窗与「立即更新」（GitHub Releases 检查 / 下载 / SHA256 校验 / 替换重启）、历史图片可拖入画面、对比标签跟随分隔条且点击切换只显示当前标签；删除系统标题栏改为整窗自绘（标题文字、皮肤、☰ 菜单、最小化 / 最大化 / 关闭），看图 / 对比改为顶部居中悬浮胶囊，对比左右角增加导入 / 粘贴 / 删除快捷按钮；☰ 菜单统一收纳并在对比模式下弹出左右选择面板；设置改为常规 / 看图 / 对比 / 快捷键 / 格式关联 5 页；缩放改为对数弹簧无极缩放、放大后不锁边界、百分比可固定或渐隐且对比两侧同一水平线；新增 F1 直方图、右下角导航器、左下角常驻快捷键提示（F2）；缩略图按原图比例显示 + 后台无感预热；悬浮边栏折叠为短窄条并横纵同时展开；支持多窗口；双击不再复位缩放
+- **v1.8.1**：维护更新——程序内 GitHub 地址改为仓库新地址（`YannJunYu/tubi`），“关于”页仓库链接、检查更新与立即更新全部直连新地址；源码目录与主页面文件重命名为 `tubi/`、`tubi/tubi.html`；功能与操作方式与 v1.8 相同
 
 ## 构建说明（可选）
 
 宿主为 C#（.NET Framework 4.8，系统自带 `csc.exe`），以 `-resource:` 把 HTML、图标与 WebView2 组件内嵌为单文件 `exe`：
 
-1. 修改 `图片滑动对比.html` 后复制到 `图片滑动对比/build/res/index.html`。
-2. 更新 `build/src/Program.cs` 顶部的版本常量。
-3. 在 `图片滑动对比/build` 下用 x64 `csc.exe` 编译（`-target:winexe -platform:x64 -codepage:65001`，引用 `deps` 下两个托管 DLL 并内嵌资源），产物输出到 `out\图比.exe`（该目录为构建中间产物，未纳入版本库）。
+1. 修改 `tubi/tubi.html` 后复制到 `tubi/build/res/index.html`。
+2. 更新 `tubi/build/src/Program.cs` 顶部的版本常量。
+3. 在 `tubi/build` 下用 x64 `csc.exe` 编译（`-target:winexe -platform:x64 -codepage:65001`，引用 `deps` 下两个托管 DLL 并内嵌资源），产物输出到 `out\图比.exe`（该目录为构建中间产物，未纳入版本库）。

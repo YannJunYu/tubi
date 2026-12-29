@@ -1,5 +1,5 @@
 # 编译中间产物（交付版可执行文件见根目录「图比 vX.Y」）
-图片滑动对比/build/out/
+tubi/build/out/
 
 # 成品版本目录不入库：exe 与使用说明统一通过 GitHub Releases 发布（本地保留最新 3 个版本）
 图比 v*/
