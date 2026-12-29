@@ -2,7 +2,7 @@
 
 一个零依赖、离线运行的 Windows 11 桌面小软件：既能当看图工具（默认「看图」模式，滚轮缩放、← → 切换同文件夹图片），也能把两张图片放在一起，用滑动（左右 / 上下）或点击切换的方式快速对比差异。单文件 `exe` 直接双击即可运行，无需安装。
 
-> **下载最新版**：[GitHub Releases](https://github.com/YannJunYu/tubi/releases/latest)（`Tubi-v1.8.exe` + `Tubi-v1.8-Manual.txt`）。仓库只存放源码与构建文件，可执行文件统一通过 Releases 发布。
+> **下载最新版 v1.8.1**：[GitHub Releases](https://github.com/YannJunYu/tubi/releases/latest)（`Tubi-v1.8.1.exe` + `Tubi-v1.8.1-Manual.txt`）。仓库只存放源码与构建文件，可执行文件统一通过 Releases 发布。
 
 ## 功能特点
 
